@@ -1,0 +1,16 @@
+# Secrets
+.env*
+!.env.example
+
+# Your profile, resumes and applications
+.path-lens.json*
+*-Resume.docx
+*-Cover-Letter.docx
+resume.txt
+letter.txt
+role.json
+Fit-review.md
+
+# Dependencies and logs
+node_modules/
+*.log

@@ -1,0 +1,3 @@
+All LLM calls must go through a single function in one file. It must be in mock mode by default and only make real calls when ALLOW_API_CALLS=true. Never set that flag or run a real call yourself. Before I enable it, show me the model, the number of calls and the estimated cost. Ensure that there is a button on each screen confirming before making an API call. 
+
+Keep everything as simple as possible. Test everything always, fix it in the simplest way possible, without compromising security and safety.
