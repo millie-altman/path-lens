@@ -1,5 +1,7 @@
 # Path Lens
 
+> 📖 **Write-up on Cyber Grad Chronicles:** [Path Lens Engineering Journal](https://cybergradchronicles.com/research/path-lens-engineering-journal)
+
 A job search workspace that runs on your own computer. Bring your resume and a job posting. Path Lens shows which requirements you meet, drafts an application from facts you've provided, and waits for you to approve it.
 
 ![Fit analysis for a sample job](docs/workspace.png)
